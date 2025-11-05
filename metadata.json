@@ -1,0 +1,7 @@
+{
+  "name": "Kaç Gibi?",
+  "description": "A web application to discover and book appointments for local services like car washes, hair salons, barbers, and beauty services. It includes a separate portal for business owners and a loyalty token system for regular customers.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
